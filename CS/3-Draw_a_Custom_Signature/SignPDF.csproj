@@ -41,11 +41,11 @@
     <PackageReference Include="DevExpress.Document.Processor" Version="26.1.*" />
     <PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="10.0.10" />
     <PackageReference Include="DevExpress.Drawing.Skia" Version="26.1.*" />
-    <PackageReference Include="DevExpress.Maui.Editors" Version="24.2.*" />
-    <PackageReference Include="DevExpress.Maui.Controls" Version="24.2.*" />
+    <PackageReference Include="DevExpress.Maui.Editors" Version="26.1.*" />
+    <PackageReference Include="DevExpress.Maui.Controls" Version="26.1.*" />
     <PackageReference Include="DevExpress.Pdf.SkiaRenderer" Version="26.1.*" />
     <PackageReference Include="SkiaSharp.Views.Maui.Controls" Version="4.150.1" />
     <PackageReference Include="DevExpress.Data" Version="26.1.*" />
-    <TrimmableAssembly Include="DevExpress.Data.v24.2.*" />
+    <TrimmableAssembly Include="DevExpress.Data.v26.1.*" />
   </ItemGroup>
 </Project>
